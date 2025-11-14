@@ -1,0 +1,122 @@
+.cont22 {
+  width: 550px;
+height: 1000px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+
+ 
+  border-radius: 10px;
+}
+*{
+  box-sizing: border-box;
+}
+
+.groupImage{
+  width: 396px;
+  height: 232;
+}
+p{
+  font-size: 36px;
+  font-weight: 600;
+  font-family: sans-serif;
+  width: 347px;
+  height: 40px;
+  margin: 32px 167px 16px 36px;
+}
+.p2{
+  width: 320px;
+  height: 56px;
+  font-size: 16px;
+  font-weight: 300;
+  color:#222222;
+  margin: 16px 194px 20px 36px;
+}
+.hero-con{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: center;
+ 
+}.card{
+  align-self: center;
+  width: 180px;
+  height:300px ;
+  justify-items: center;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  position: relative;
+
+ 
+}
+.card-info{
+  display: flex;
+  justify-items: center;
+   font-weight: 300px;
+  height: 14px;
+  margin-bottom: 5px;
+  font-weight: 300;
+
+ 
+}
+.tit{
+  font-size: 12px;
+  margin: 5px;
+  width: 180px;
+  height: 14px;
+  margin-top: 5px;
+  font-weight: 300;
+
+}
+.eval{
+  font-size: 12px;
+  margin: 5px;
+  height: 14px;
+
+}
+.price{
+  font-size: 12px;
+  height: 14px;
+  margin-top: 5px;
+  margin-left: 5px;
+  text-align: left;
+}
+.card-pic{
+  padding: 0px;
+  max-width: 300px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+.star{
+padding: 1px;
+  width: 20px;
+  height: 20px;
+}
+.gray{
+  color: #918e9b;
+  font-weight: 300;
+}
+.card-con{
+  display: flex;
+  justify-content: space-around;
+  margin: 20px;
+  padding: 20px;
+  align-self: center;
+  align-content: center;
+  margin: 19px;
+  overflow-x:auto ;
+  width: inherit;
+}
+.cardbud{
+  position: absolute ;
+  top: 20px;
+  left: 10px;
+  padding: 2px 4px;
+  border-radius: 2px;
+  height: auto;
+  background-color: #918e9b;
+  color: white;
+
+}
